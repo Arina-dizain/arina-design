@@ -39,14 +39,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     
-    <!-- СЕО ОПТИМИЗАЦИЯ ДЛЯ МЕЖДУНАРОДНОГО РАСШИРЕНИЯ И ПОИСКОВЫХ СИСТЕМ -->
     <title>Дизайн для бизнеса | ВК, WB, OZON | Арина Худякова</title>
     <meta name="description" content="Профессиональная разработка продающего дизайна и инфографики для бизнеса. Комплексное оформление сообществ ВК, конверсионные карточки товаров для Wildberries и Ozon. Маркетинговый подход к визуалу.">
     <meta name="keywords" content="дизайн вконтакте, оформление группы вк, инфографика для маркетплейсов, карточки товаров wildberries, дизайн озон, продающий визуал, арина худякова дизайн">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://lady-stretch.github.io/">
 
-    <!-- OPEN GRAPH ДЛЯ ПРЕМИАЛЬНОГО ОТОБРАЖЕНИЯ В TELEGRAM И ВКОНТАКТЕ -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Дизайн для бизнеса | ВК, WB, OZON | Арина Худякова">
     <meta property="og:description" content="Создаю дизайн, который помогает бизнесу расти и вызывать доверие. Упаковка групп ВК и карточек товаров.">
@@ -55,7 +53,6 @@
     <meta property="og:site_name" content="Арина Худякова | Дизайн">
     <meta property="og:locale" content="ru_RU">
 
-    <!-- ГЛОБАЛЬНАЯ СЕМАНТИЧЕСКАЯ РАЗМЕТКА SCHEMA.ORG -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -75,13 +72,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <script src="https://unpkg.com/imask"></script>
-
     <style>
-        /* ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ДЛЯ СВЕТЛОЙ ТЕМЫ */
         :root {
             --bg-deep: #F4F4F9; 
-            --glass-bg: rgba(255, 255, 255, 0.45); 
+            --glass-bg: rgba(255, 255, 255, 0.55); 
             --glass-border: 1px solid rgba(0, 0, 0, 0.06); 
             --accent-blue: #0066FF; 
             --text-main: #0A0A10; 
@@ -89,12 +83,12 @@
             --elem-bg: rgba(0, 0, 0, 0.03);
             --elem-border: rgba(0, 0, 0, 0.08);
             --nav-bg: rgba(244, 244, 249, 0.85);
+            --card-shadow: 0 10px 30px rgba(0,0,0,0.02);
             --font-main: 'Manrope', sans-serif;
             --font-serif: 'Cormorant Garamond', serif;
             --transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
         }
 
-        /* ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ДЛЯ ТЕМНОЙ ТЕМЫ (ТЕНЬ) */
         [data-theme="dark"] {
             --bg-deep: #05050A; 
             --glass-bg: rgba(255, 255, 255, 0.02); 
@@ -105,248 +99,140 @@
             --elem-bg: rgba(255, 255, 255, 0.04);
             --elem-border: rgba(255, 255, 255, 0.12);
             --nav-bg: rgba(5, 5, 10, 0.85);
+            --card-shadow: 0 15px 35px rgba(0,0,0,0.2);
         }
 
-        /* СБРОС СТИЛЕЙ */
-        * { 
-            box-sizing: border-box; 
-            margin: 0; 
-            padding: 0; 
-            outline: none; 
-            -webkit-tap-highlight-color: transparent; 
-        }
-        
-        html { 
-            scroll-behavior: smooth; 
-        }
-        
-        html, body {
-            overflow-x: hidden !important;
-            width: 100%;
-            position: relative;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; outline: none; -webkit-tap-highlight-color: transparent; }
+        html { scroll-behavior: smooth; }
+        html, body { overflow-x: hidden !important; width: 100%; position: relative; }
 
         body { 
-            background: var(--bg-deep); 
-            color: var(--text-main);
-            font-family: var(--font-main); 
-            line-height: 1.6;
+            background: var(--bg-deep); color: var(--text-main); font-family: var(--font-main); line-height: 1.6;
             background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
-            transition: background-color 0.5s ease, color 0.5s ease;
-            -webkit-font-smoothing: antialiased;
-            text-rendering: optimizeLegibility;
+            transition: background-color 0.5s ease, color 0.5s ease; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
         }
 
-        h1, h2, h3, .serif { 
-            font-family: var(--font-serif); 
-            font-weight: 500; 
-            letter-spacing: 1px; 
-        }
-        
-        a { 
-            text-decoration: none; 
-            color: inherit; 
-            transition: var(--transition); 
-        }
+        h1, h2, h3, .serif { font-family: var(--font-serif); font-weight: 500; letter-spacing: 1px; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
 
-        /* --- КОМПОНЕНТЫ ИНТЕРФЕЙСА (ГЛАСМОРФИЗМ) --- */
         .glass {
-            background: var(--glass-bg);
-            backdrop-filter: blur(25px) saturate(140%);
-            -webkit-backdrop-filter: blur(25px) saturate(140%);
-            border: var(--glass-border);
-            transition: background-color 0.5s ease, border-color 0.5s ease;
+            background: var(--glass-bg); backdrop-filter: blur(25px) saturate(140%); -webkit-backdrop-filter: blur(25px) saturate(140%);
+            border: var(--glass-border); transition: var(--transition); box-shadow: var(--card-shadow);
         }
 
         .btn-lens {
-            background: var(--elem-bg);
-            backdrop-filter: blur(15px) saturate(160%);
-            -webkit-backdrop-filter: blur(15px) saturate(160%);
-            border: 1px solid var(--elem-border);
-            border-radius: 12px;
-            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
+            background: var(--elem-bg); backdrop-filter: blur(15px) saturate(160%); -webkit-backdrop-filter: blur(15px) saturate(160%);
+            border: 1px solid var(--elem-border); border-radius: 12px; transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
         }
-        .btn-lens:hover {
-            transform: scale(1.03) translateY(-1px);
-            border-color: var(--accent-blue);
+        .btn-lens:hover { transform: scale(1.02) translateY(-1px); border-color: var(--accent-blue); }
+
+        .btn-action {
+            padding: 16px 32px; border: 1px solid var(--accent-blue); color: var(--accent-blue);
+            text-transform: uppercase; font-size: 11px; letter-spacing: 2px; font-weight: 600;
+            background: transparent; border-radius: 12px; cursor: pointer; transition: var(--transition); text-align: center;
         }
+        .btn-action:hover { background: var(--accent-blue); color: #000; transform: translateY(-2px); box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2); }
 
         /* --- ШАПКА САЙТА (HEADER) --- */
         header {
-            position: fixed; 
-            top: 0; 
-            width: 100%; 
-            padding: 20px 5%;
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center;
-            z-index: 2000; 
-            transition: all 0.5s ease; 
-            background: transparent; 
+            position: fixed; top: 0; width: 100%; padding: 25px 5%;
+            display: flex; justify-content: space-between; align-items: center; z-index: 2000; transition: all 0.5s ease; background: transparent; 
         }
-
         header.scrolled { 
-            background: var(--nav-bg) !important; 
-            backdrop-filter: blur(20px) saturate(140%) !important; 
-            -webkit-backdrop-filter: blur(20px) saturate(140%) !important; 
-            padding: 12px 5% !important; 
-            border-bottom: var(--glass-border);
+            background: var(--nav-bg) !important; backdrop-filter: blur(20px) saturate(140%) !important; -webkit-backdrop-filter: blur(20px) saturate(140%) !important; 
+            padding: 14px 5% !important; border-bottom: var(--glass-border);
         }
+        .header-left, .header-right { display: flex; align-items: center; width: 33%; }
+        .header-right { justify-content: flex-end; gap: 15px; }
+        .header-center { width: 34%; display: flex; justify-content: center; }
+        .brand-logo { font-family: var(--font-serif); font-size: 24px; letter-spacing: 4px; text-transform: uppercase; color: var(--text-main); font-weight: 600; }
+        #themeToggle { padding: 0 15px; height: 38px; font-size: 10px; font-weight: 600; letter-spacing: 2px; color: var(--text-main); text-transform: uppercase; }
 
-        .header-left, .header-right {
-            display: flex; 
-            align-items: center; 
-            width: 33%;
-        }
-        .header-right {
-            justify-content: flex-end; 
-            gap: 15px;
-        }
-        .header-center {
-            width: 34%; 
-            display: flex; 
-            justify-content: center;
-        }
-
-        .brand-logo {
-            font-family: var(--font-serif);
-            font-size: 24px;
-            letter-spacing: 4px;
-            text-transform: uppercase;
-            color: var(--text-main);
-            font-weight: 600;
-            transition: var(--transition);
-        }
-
-        #themeToggle {
-            padding: 0 15px; 
-            height: 38px; 
-            font-size: 10px; 
-            font-weight: 600; 
-            letter-spacing: 2px;
-            color: var(--text-main); 
-            text-transform: uppercase;
-        }
-
-        /* БУРГЕР-МЕНЮ СЛЕВА (ИЗ 4 СТРОГИХ ЛИНИЙ) */
-        .nav-trigger { 
-            position: relative; 
-            display: flex; 
-            align-items: center; 
-            justify-content: center; 
-            z-index: 2200; 
-            width: 44px; 
-            height: 44px; 
-        }
-        .nav-trigger span { 
-            position: absolute; 
-            left: 10px; 
-            height: 1.5px; 
-            background: var(--text-main); 
-            transition: var(--transition); 
-            width: 24px; 
-            border-radius: 1px;
-        }
+        /* БУРГЕР-МЕНЮ */
+        .nav-trigger { position: relative; display: flex; align-items: center; justify-content: center; z-index: 2200; width: 44px; height: 44px; }
+        .nav-trigger span { position: absolute; left: 10px; height: 1.5px; background: var(--text-main); transition: var(--transition); width: 24px; border-radius: 1px; }
         .nav-trigger span:nth-child(1) { top: 13px; }
         .nav-trigger span:nth-child(2) { top: 19px; }
         .nav-trigger span:nth-child(3) { top: 25px; }
         .nav-trigger span:nth-child(4) { top: 31px; }
-
         .nav-trigger.active span:nth-child(1) { top: 21px; transform: rotate(45deg); width: 26px; }
         .nav-trigger.active span:nth-child(2) { opacity: 0; transform: translateX(-10px); }
         .nav-trigger.active span:nth-child(3) { opacity: 0; transform: translateX(10px); }
         .nav-trigger.active span:nth-child(4) { top: 21px; transform: rotate(-45deg); width: 26px; }
 
-        /* БОКОВАЯ ШТОРКА НАВИГАЦИИ */
         .glass-sidebar {
-            position: fixed; 
-            top: 0; 
-            left: -100%; 
-            width: 320px; 
-            height: 100vh;
-            background: var(--nav-bg); 
-            backdrop-filter: blur(30px) saturate(150%); 
-            -webkit-backdrop-filter: blur(30px) saturate(150%); 
-            border-right: var(--glass-border);
-            z-index: 2100; 
-            display: flex; 
-            flex-direction: column;
-            padding: 100px 40px 40px;      
+            position: fixed; top: 0; left: -100%; width: 320px; height: 100vh; background: var(--nav-bg); 
+            backdrop-filter: blur(30px) saturate(150%); -webkit-backdrop-filter: blur(30px) saturate(150%); 
+            border-right: var(--glass-border); z-index: 2100; display: flex; flex-direction: column; padding: 120px 40px 40px;      
             transition: left 0.6s cubic-bezier(0.785, 0.135, 0.15, 0.86); 
         }
-        .glass-sidebar.active { 
-            left: 0; 
-        }
-
-        .sidebar-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,0.2);
-            opacity: 0;
-            visibility: hidden;
-            z-index: 2050;
-            transition: var(--transition);
-            backdrop-filter: blur(4px);
-        }
-        .sidebar-overlay.active {
-            opacity: 1;
-            visibility: visible;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: column;
-            gap: 25px;
-        }
-        .nav-links a {
-            font-size: 14px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-weight: 500;
-            color: var(--text-main);
-            opacity: 0.7;
-        }
-        .nav-links a:hover {
-            opacity: 1;
-            color: var(--accent-blue);
-            transform: translateX(5px);
-        }
+        .glass-sidebar.active { left: 0; }
+        .sidebar-overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.3); opacity: 0; visibility: hidden; z-index: 2050; transition: var(--transition); backdrop-filter: blur(4px); }
+        .sidebar-overlay.active { opacity: 1; visibility: visible; }
+        .nav-links { display: flex; flex-direction: column; gap: 25px; }
+        .nav-links a { font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; color: var(--text-main); opacity: 0.7; }
+        .nav-links a:hover { opacity: 1; color: var(--accent-blue); transform: translateX(5px); }
         
-        /* КОНТЕЙНЕР ДЛЯ СЕТКИ BENTO */
-        .main-container {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 120px 5% 60px;
-            min-height: 120vh;
+        /* --- СЕТКА BENTO GRID --- */
+        .main-container { max-width: 1400px; margin: 0 auto; padding: 120px 4% 40px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .bento-item { border-radius: 24px; padding: 40px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; }
+        .span-2 { grid-column: span 2; }
+        .span-3 { grid-column: span 3; }
+
+        /* Внутренние элементы Bento */
+        .bento-label { font-size: 11px; text-transform: uppercase; letter-spacing: 3px; color: var(--accent-blue); font-weight: 700; }
+        .bento-title { font-size: clamp(28px, 4vw, 42px); line-height: 1.1; margin-bottom: 10px; font-weight: 400; }
+        .bento-text { font-size: 15px; opacity: 0.8; font-weight: 300; line-height: 1.7; }
+        
+        /* Калькулятор стили */
+        .calc-container { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 20px; }
+        .calc-options { display: flex; flex-direction: column; gap: 16px; }
+        .checkbox-tile {
+            display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; 
+            border-radius: 14px; border: 1px solid var(--elem-border); background: var(--elem-bg); cursor: pointer; transition: var(--transition);
+        }
+        .checkbox-tile:hover { border-color: var(--accent-blue); }
+        .checkbox-tile input { width: 18px; height: 18px; accent-color: var(--accent-blue); cursor: pointer; }
+        .calc-result-box {
+            border-radius: 18px; border: 1px dashed var(--accent-blue); padding: 40px; 
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: rgba(56, 189, 248, 0.02);
+        }
+        .price-display { font-family: var(--font-serif); font-size: 56px; color: var(--accent-blue); margin: 15px 0; }
+
+        /* Форма обратной связи */
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 15px; }
+        .form-grid input {
+            width: 100%; padding: 18px 24px; border-radius: 12px; border: 1px solid var(--elem-border); 
+            background: var(--elem-bg); color: var(--text-main); font-family: var(--font-main); font-size: 15px; transition: var(--transition);
+        }
+        .form-grid input:focus { border-color: var(--accent-blue); background: transparent; }
+
+        @media (max-width: 1024px) {
+            .main-container { grid-template-columns: 1fr; }
+            .span-2, .span-3 { grid-column: span 1; }
+            .calc-container { grid-template-columns: 1fr; }
         }
 
-        @media (max-width: 768px) {
-            .glass-sidebar { width: 100%; left: -100%; text-align: center; justify-content: center; }
-            .nav-links { gap: 35px; }
-            .nav-links a { font-size: 18px; }
-            .header-left, .header-right { width: 40%; }
-            .header-center { width: 20%; }
-            .brand-logo { font-size: 18px; letter-spacing: 2px; }
+        @media (max-width: 600px) {
+            .bento-item { padding: 30px 20px; }
+            .form-grid { grid-template-columns: 1fr; }
         }
     </style>
 </head>
 <body>
 
-<!-- Затемнение заднего плана при выезде шторки -->
 <div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleNav()"></div>
 
-<!-- Боковая шторка навигации (Гласморфизм) -->
+<!-- Боковая шторка навигации -->
 <nav class="glass-sidebar" id="navOverlay">
     <div class="nav-links">
-        <a href="#about" onclick="toggleNav()">Обо мне</a>
+        <a href="#about" onclick="toggleNav()">О концепции</a>
         <a href="#portfolio" onclick="toggleNav()">Портфолио</a>
-        <a href="#prices" onclick="toggleNav()">Услуги и Прайс</a>
+        <a href="#prices" onclick="toggleNav()">Тарифы</a>
+        <a href="#calculator" onclick="toggleNav()">Калькулятор</a>
         <a href="#process" onclick="toggleNav()">Этапы работы</a>
-        <a href="journal.html">Журнал / Блог</a>
+        <a href="journal.html">Журнал эксперта</a>
         <a href="https://vk.com/im?sel=-233807236&entrypoint=community_page" target="_blank" style="color: var(--accent-blue); font-weight: 600;">Обсудить проект →</a>
     </div>
 </nav>
@@ -355,34 +241,212 @@
 <header id="header">
     <div class="header-left">
         <div class="nav-trigger btn-lens" id="navTrigger" onclick="toggleNav()">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
+            <span></span><span></span><span></span><span></span>
         </div>
     </div>
-
-    <div class="header-center">
-        <div class="brand-logo">Arina.Design</div>
-    </div>
-
-    <div class="header-right">
-        <button id="themeToggle" class="btn-lens" onclick="toggleTheme()" aria-label="Переключить тему">СВЕТ</button>
-    </div>
+    <div class="header-center"><div class="brand-logo">Arina.Design</div></div>
+    <div class="header-right"><button id="themeToggle" class="btn-lens" onclick="toggleTheme()">СВЕТ</button></div>
 </header>
 
-<!-- Основной каркас под Bento Grid -->
+<!-- Центральный хаб Bento Grid -->
 <main class="main-container">
     
-    <!-- ТУТ БУДУТ ВАШИ КАРТОЧКИ БЕНТО СЕТКИ -->
-    <div style="text-align: center; padding: 100px 0; opacity: 0.5;">
-        <h2 class="serif" style="font-size: 32px; margin-bottom: 15px;">Архитектура Bento-Glass Сетки</h2>
-        <p style="font-size: 14px;">Консоль активна. Каркас готов к развертыванию функциональных блоков.</p>
-    </div>
+    <!-- БЛОК 1: Главное УТП (Hero) -->
+    <section class="bento-item glass span-2" id="about">
+        <div>
+            <span class="bento-label">Упаковка бизнеса</span>
+            <h1 class="bento-title" style="margin-top: 15px;">Дизайн, который помогает <br><span style="color: var(--accent-blue); font-style: italic;">расти и вызывать доверие</span></h1>
+            <p class="bento-text" style="margin-top: 15px;">
+                Я — Арина Худякова, дизайнер инфографики. Мой подход — это сплав сильного маркетинга и выверенной премиальной эстетики. Я не просто создаю красивые картинки, я выделяю ключевые преимущества вашего продукта и создаю визуал, который привлекает и мотивирует к покупке.
+            </p>
+        </div>
+        <a href="https://vk.com/im?sel=-233807236&entrypoint=community_page" target="_blank" class="btn-action" style="width: fit-content;">Связаться в ВК</a>
+    </section>
+
+    <!-- БЛОК 2: Индикатор статуса -->
+    <section class="bento-item glass">
+        <div>
+            <span class="bento-label">Live статус</span>
+            <h3 class="serif" style="font-size: 28px; margin-top: 15px; color: var(--accent-blue);">🟢 Доступна для задач</h3>
+            <p class="bento-text" style="margin-top: 10px;">Беру в работу до 2 проектов на этой неделе. Анализ ниши и конкурентов включен в каждый тариф.</p>
+        </div>
+        <div style="font-size: 12px; opacity: 0.5; text-transform: uppercase; letter-spacing: 1px;">Сроки работы: от 1 до 7 дней</div>
+    </section>
+
+    <!-- БЛОК 3: Маркетинговый манифест -->
+    <section class="bento-item glass">
+        <span class="bento-label">Стратегия продаж</span>
+        <h3 class="serif" style="font-size: 32px;">Почему это <br><span style="color: var(--accent-blue); font-style: italic;">работает?</span></h3>
+        <p class="bento-text">
+            Дизайн без аналитики — это просто декор. Перед началом отрисовки я изучаю карточки конкурентов на WB/Ozon, нахожу слабые места в подаче тезисов и выстраиваю логическую структуру слайдов, которая закроет все страхи покупателя.
+        </p>
+    </section>
+
+    <!-- БЛОК 4: Портфолио / Кейсы -->
+    <section class="bento-item glass span-2" id="portfolio">
+        <div>
+            <span class="bento-label">Портфолио</span>
+            <h3 class="serif" style="font-size: 32px; margin-top: 10px;">Флагманские решения</h3>
+            <p class="bento-text" style="margin-bottom: 20px;">Посмотрите примеры оформления комплексных сообществ ВК и карточек товаров для крупных категорий маркетплейсов.</p>
+            
+            <!-- Здесь будут размещаться изображения ваших кейсов -->
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div style="background: var(--elem-bg); border: var(--glass-border); border-radius: 12px; padding: 40px 20px; text-align: center; font-size: 13px; opacity: 0.6;">[ Кейс: Оформление ВК "РЕСУРС" ]</div>
+                <div style="background: var(--elem-bg); border: var(--glass-border); border-radius: 12px; padding: 40px 20px; text-align: center; font-size: 13px; opacity: 0.6;">[ Кейс: Инфографика Робот-пылесос ]</div>
+            </div>
+        </div>
+        <a href="https://vk.com/reviews-233807236" target="_blank" style="font-size: 12px; color: var(--accent-blue); text-transform: uppercase; letter-spacing: 2px; font-weight: 600;">Читать отзывы клиентов в ВК →</a>
+    </section>
+
+    <!-- БЛОК 5: Тарифная сетка (Оформление ВК) -->
+    <section class="bento-item glass span-3" id="prices">
+        <span class="bento-label">Стоимость услуг</span>
+        <h3 class="serif" style="font-size: 36px; text-align: center; margin-bottom: 20px;">Готовые пакеты оформления ВКонтакте</h3>
+        
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
+            <div style="padding: 30px; border-radius: 16px; background: var(--elem-bg); border: 1px solid var(--elem-border);">
+                <h4 class="serif" style="font-size: 24px;">МИНИ</h4>
+                <div class="serif" style="font-size: 32px; color: var(--accent-blue); margin: 10px 0;">1 890 ₽</div>
+                <p style="font-size: 13px; opacity: 0.8; font-weight: 300;">• Обложка для смартфона (мобильная)<br>• Быстрое согласование<br>• Срок: 1-2 дня</p>
+            </div>
+            <div style="padding: 30px; border-radius: 16px; background: var(--elem-bg); border: 1px solid var(--accent-blue);">
+                <h4 class="serif" style="font-size: 24px;">СТАНДАРТ</h4>
+                <div class="serif" style="font-size: 32px; color: var(--accent-blue); margin: 10px 0;">2 590 ₽</div>
+                <p style="font-size: 13px; opacity: 0.8; font-weight: 300;">• Пакет обложек «Адаптивный»<br>• Версия для ПК + версия для телефона<br>• 1 этап согласования прав <br>• Срок: 1-3 дня</p>
+            </div>
+            <div style="padding: 30px; border-radius: 16px; background: var(--elem-bg); border: 1px solid var(--elem-border);">
+                <h4 class="serif" style="font-size: 24px;">БИЗНЕС ⭐</h4>
+                <div class="serif" style="font-size: 32px; color: var(--accent-blue); margin: 10px 0;">3 890 ₽</div>
+                <p style="font-size: 13px; opacity: 0.8; font-weight: 300;">• Обложка для ПК + обложка для телефона<br>• Кнопки меню (до 5 шт.)<br>• Блок услуг (до 4 шт.)<br>• 2 этапа согласования<br>• Срок: 2-5 дней</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 6: Смарт-калькулятор на JS -->
+    <section class="bento-item glass span-3" id="calculator">
+        <div>
+            <span class="bento-label">Конфигуратор стоимости</span>
+            <h3 class="serif" style="font-size: 32px; margin-top: 10px;">Интерактивный расчет стоимости слайдов маркетплейсов</h3>
+        </div>
+        
+        <div class="calc-container">
+            <div class="calc-options">
+                <div class="checkbox-tile">
+                    <label style="font-size: 14px; font-weight: 500; cursor: pointer;">
+                        <input type="checkbox" id="mainSlide" onchange="calculatePrice()" checked disabled> Главный (титульный) слайд
+                    </label>
+                    <span style="font-weight: 600;">890 ₽</span>
+                </div>
+                <div class="checkbox-tile">
+                    <label style="font-size: 14px; font-weight: 500; cursor: pointer;">
+                        Количество дополнительных слайдов (+690₽/шт)
+                    </label>
+                    <input type="number" id="extraSlides" min="0" value="0" oninput="calculatePrice()" style="width: 60px; padding: 6px; border-radius: 6px; border: 1px solid var(--elem-border); text-align: center; background: var(--bg-deep); color: var(--text-main);">
+                </div>
+                <div class="checkbox-tile">
+                    <label style="font-size: 14px; font-weight: 500; cursor: pointer;">
+                        <input type="checkbox" id="resizeDesign" onchange="calculatePrice()"> Нужен ресайз / адаптация под другой цвет (+50%)
+                    </label>
+                </div>
+            </div>
+            
+            <div class="calc-result-box">
+                <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; opacity: 0.6;">Итоговая стоимость инфографики</span>
+                <div class="price-display" id="totalPriceDisplay">890 ₽</div>
+                <span style="font-size: 12px; opacity: 0.5;">*Правки и цветокоррекция включены в стоимость. Сроки: 2-7 дней.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- БЛОК 7: Этапы работы -->
+    <section class="bento-item glass span-2" id="process">
+        <span class="bento-label">Алгоритм взаимодействия</span>
+        <h3 class="serif" style="font-size: 32px;">Этапы реализации</h3>
+        <p class="bento-text" style="font-size: 14px; opacity: 0.9;">
+            1. **Разбор аналитики:** Обсуждаем цели, анализируем конкурентов и утверждаем референсы.<br>
+            2. **Внесение предоплаты:** Утверждаем точные сроки выполнения и фиксируем стоимость.<br>
+            3. **Отрисовка концепции:** Я разрабатываю макеты и полностью адаптирую их под экраны или требования соцсети.<br>
+            4. **Финальные правки:** Учитываю ваши пожелания, подготавливаю файлы в высоком качестве (PNG/PSD).
+        </p>
+    </section>
+
+    <!-- БЛОК 8: Промо-акция -->
+    <section class="bento-item glass" style="background: rgba(56, 189, 248, 0.04); border-color: var(--accent-blue);">
+        <span class="bento-label" style="color: var(--accent-blue);">Бонус резидента</span>
+        <h3 class="serif" style="font-size: 26px;">Скидка 5% на первый заказ</h3>
+        <p class="bento-text" style="font-size: 14px;">Дарится при оформлении заявки в течение 3 дней за подписку на сообщество ВКонтакте!</p>
+        <a href="https://vk.com/im?sel=-233807236&entrypoint=community_page" target="_blank" class="btn-action" style="font-size: 10px; padding: 12px 20px;">Зафиксировать скидку</a>
+    </section>
 
 </main>
 
+<!-- ========================================== -->
+<!-- ⚖️ ЮРИДИЧЕСКИЙ ФУТЕР ДЛЯ САМОЗАНЯТОЙ (НПД) -->
+<!-- ========================================== -->
+<footer style="padding: 0 4% 40px; margin-top: 40px;">
+    <div class="glass" style="max-width: 1400px; margin: 0 auto; border-radius: 24px; padding: 50px 40px; display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px;">
+        
+        <div>
+            <div class="serif" style="font-size: 26px; letter-spacing: 2px; color: var(--accent-blue); margin-bottom: 15px; font-weight: 600;">Arina.Design</div>
+            <p style="font-size: 13px; opacity: 0.7; max-width: 320px; font-weight: 300; margin-bottom: 25px;">
+                Продающий дизайн графики для маркетплейсов и бизнеса. Маркетинг встречает эстетику формы.
+            </p>
+            <div style="font-size: 11px; opacity: 0.5; line-height: 1.6;">
+                <span style="text-transform: uppercase; font-weight: 600; display: block; margin-bottom: 4px; color: var(--text-main);">Реквизиты автора</span>
+                Самозанятая Худякова Арина Николаевна<br>
+                ИНН: 110123456789 (Укажите верный ИНН Арины)<br>
+                Статус: Налог на профессиональный доход (НПД)
+            </div>
+        </div>
+
+        <div>
+            <h4 style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--accent-blue); font-weight: 700; margin-bottom: 15px;">Документы</h4>
+            <ul style="list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 10px; font-weight: 300;">
+                <li><a href="offer.html" style="opacity: 0.7;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">Договор оферты</a></li>
+                <li><a href="privacy.html" style="opacity: 0.7;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">Политика конфиденциальности</a></li>
+                <li><a href="consent.html" style="opacity: 0.7;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.7'">Согласие на обработку ПД</a></li>
+            </ul>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 20px; align-items: flex-end; text-align: right;">
+            <div style="width: 100%;">
+                <h4 style="font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: var(--accent-blue); font-weight: 700; margin-bottom: 15px;">Обсудить ваш проект</h4>
+                <a href="mailto:hello@arina.design" style="font-size: 16px; font-weight: 500; display: block; margin-bottom: 15px;">hello@arina.design</a>
+            </div>
+            
+            <div style="display: flex; gap: 12px;">
+                <a href="https://vk.com/im?sel=-233807236&entrypoint=community_page" target="_blank" class="btn-lens" style="width: 44px; height: 44px; border-radius: 10px;" aria-label="ВКонтакте">
+                    <svg width="20" height="20" viewBox="0 0 24 24" style="fill: var(--text-main);"><path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14c5.6 0 6.93-1.33 6.93-6.93V8.93C22 3.33 20.67 2 15.07 2zm3.1 13.08c0 .12-.04.22-.11.3-.08.08-.19.12-.32.12h-1.5c-.32 0-.6-.11-.84-.33-.24-.22-.44-.52-.61-.88-.23-.49-.46-.86-.68-1.12-.22-.26-.45-.39-.68-.39-.1 0-.19.02-.28.07-.09.05-.16.12-.21.21-.1.17-.15.42-.15.76v.88c0 .2-.06.36-.17.47s-.27.17-.47.17h-.8c-.78 0-1.48-.24-2.11-.73-.63-.49-1.16-1.16-1.59-2.02-.44-.86-.87-1.89-1.28-3.08-.05-.14-.02-.26.08-.36.1-.1.24-.15.42-.15h1.56c.16 0 .29.05.38.16.09.11.14.24.15.4.15.54.34 1.05.58 1.54.24.49.5.91.77 1.25.27.34.52.51.74.51.08 0 .15-.02.2-.07.05-.05.08-.11.1-.19.04-.21.06-.55.06-1.01V9.5c-.01-.35-.1-.61-.26-.78-.16-.17-.4-.28-.7-.34-.1-.02-.15-.08-.15-.17 0-.08.04-.15.13-.21.19-.13.48-.2.88-.2h1.54c.26 0 .46.06.6.18.14.12.21.32.21.61v2.33c0 .16.02.28.06.35.04.07.1.11.18.11.1 0 .23-.08.38-.23.15-.15.34-.39.56-.72.22-.33.45-.75.68-1.27.06-.14.16-.25.29-.33.13-.08.28-.12.45-.12h1.61c.19 0 .34.05.45.14.11.09.15.22.11.38-.19.72-.47 1.34-.84 1.87-.37.53-.74.92-1.1 1.16-.1.08-.15.16-.15.25 0 .07.04.14.11.22.18.2.4.48.65.84s.46.73.61 1.09c.1.25.15.48.15.7z"/></svg>
+                </a>
+                <a href="https://t.me/Resurs_syktyvkar_bot" target="_blank" class="btn-lens" style="width: 44px; height: 44px; border-radius: 10px;" aria-label="Telegram">
+                    <svg width="18" height="18" viewBox="0 0 24 24" style="fill: var(--text-main);"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.11.02-1.93 1.23-5.46 3.62-.51.35-.98.53-1.39.52-.46-.01-1.33-.26-1.98-.48-.8-.27-1.43-.42-1.37-.89.03-.25.38-.51 1.07-.78 4.2-1.82 7-3.03 8.41-3.63 4.02-1.71 4.86-2.01 5.4-2.02.12 0 .38.03.55.17.14.12.18.28.2.4z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div style="text-align: center; margin-top: 30px; font-size: 11px; opacity: 0.4; letter-spacing: 1px; text-transform: uppercase;">
+        © 2026 Arina.Design. Все права защищены.
+    </div>
+</footer>
+
 <script>
+    // --- ИНТЕРАКТИВНЫЙ КАЛЬКУЛЯТОР НА JS ---
+    function calculatePrice() {
+        let basePrice = 890; // Главный слайд ВСЕГДА включен
+        
+        let extraSlidesCount = parseInt(document.getElementById('extraSlides').value) || 0;
+        if (extraSlidesCount < 0) extraSlidesCount = 0;
+        
+        let total = basePrice + (extraSlidesCount * 690);
+        
+        let needResize = document.getElementById('resizeDesign').checked;
+        if (needResize) {
+            total = total * 1.5;
+        }
+        
+        document.getElementById('totalPriceDisplay').innerText = Math.round(total).toLocaleString() + ' ₽';
+    }
+
     // --- ПЕРЕКЛЮЧЕНИЕ ТЕМЫ (СВЕТ / ТЕНЬ) ---
     function toggleTheme() {
         const html = document.documentElement;
@@ -396,23 +460,17 @@
         btn.innerText = newTheme === 'dark' ? 'СВЕТ' : 'ТЕНЬ';
     }
 
-    // Синхронизация текста на кнопке при первичной загрузке
     window.addEventListener('DOMContentLoaded', () => {
         const theme = document.documentElement.getAttribute('data-theme');
         document.getElementById('themeToggle').innerText = theme === 'dark' ? 'СВЕТ' : 'ТЕНЬ';
     });
 
-    // Изменение прозрачности и высоты шапки при скролле
     window.addEventListener('scroll', () => {
         const header = document.getElementById('header');
-        if (window.scrollY > 30) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
+        if (window.scrollY > 30) header.classList.add('scrolled');
+        else header.classList.remove('scrolled');
     });
 
-    // Управление шторкой навигации
     function toggleNav() {
         const overlay = document.getElementById('navOverlay');
         const trigger = document.getElementById('navTrigger');
@@ -422,10 +480,8 @@
         overlay.classList.toggle('active');
         sideOverlay.classList.toggle('active');
         
-        // Блокируем скролл основного контента при открытом меню
         document.body.style.overflow = overlay.classList.contains('active') ? 'hidden' : 'auto';
     }
 </script>
-
 </body>
 </html>
