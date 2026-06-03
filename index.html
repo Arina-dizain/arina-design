@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <script>
+        // Инициализация темы по умолчанию (темная) до рендеринга страницы во избежание мерцания
+        const savedTheme = localStorage.getItem('theme') || 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme);
+    </script>
+
+    <script type="text/javascript">
+    // --- Yandex.Metrika counter ---
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=108177329', 'ym');
+    ym(108177329, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+
+    // --- Top.Mail.Ru counter ---
+    var _tmr = window._tmr || (window._tmr = []);
+    _tmr.push({id: "3755240", type: "pageView", start: (new Date()).getTime()});
+    (function (d, w, id) {
+        if (d.getElementById(id)) return;
+        var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+        ts.src = "https://top-fwz1.mail.ru/js/code.js";
+        var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+        if (w.opera == "[object Opera]") { d.addEventListener("DOMContentLoaded", f, false); } else { f(); }
+    })(document, window, "tmr-code");
+    </script>
+
+    <noscript>
+        <div>
+            <img src="https://mc.yandex.ru/watch/108177329" style="position:absolute; left:-9999px;" alt="" />
+            <img src="https://top-fwz1.mail.ru/counter?id=3755240;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" />
+        </div>
+    </noscript>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- СЕО ОПТИМИЗАЦИЯ ДЛЯ МЕЖДУНАРОДНОГО РАСШИРЕНИЯ И ПОИСКОВЫХ СИСТЕМ -->
+    <title>Дизайн для бизнеса | ВК, WB, OZON | Арина Худякова</title>
+    <meta name="description" content="Профессиональная разработка продающего дизайна и инфографики для бизнеса. Комплексное оформление сообществ ВК, конверсионные карточки товаров для Wildberries и Ozon. Маркетинговый подход к визуалу.">
+    <meta name="keywords" content="дизайн вконтакте, оформление группы вк, инфографика для маркетплейсов, карточки товаров wildberries, дизайн озон, продающий визуал, арина худякова дизайн">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://lady-stretch.github.io/">
+
+    <!-- OPEN GRAPH ДЛЯ ПРЕМИАЛЬНОГО ОТОБРАЖЕНИЯ В TELEGRAM И ВКОНТАКТЕ -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Дизайн для бизнеса | ВК, WB, OZON | Арина Худякова">
+    <meta property="og:description" content="Создаю дизайн, который помогает бизнесу расти и вызывать доверие. Упаковка групп ВК и карточек товаров.">
+    <meta property="og:url" content="https://lady-stretch.github.io/">
+    <meta property="og:image" content="logo_header_final.png">
+    <meta property="og:site_name" content="Арина Худякова | Дизайн">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- ГЛОБАЛЬНАЯ СЕМАНТИЧЕСКАЯ РАЗМЕТКА SCHEMA.ORG -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Дизайн для бизнеса Арина Худякова",
+      "image": "logo_header_final.png",
+      "url": "https://lady-stretch.github.io/",
+      "telephone": "+79087155557",
+      "priceRange": "RUB 690 - RUB 3890",
+      "description": "Разработка продающего дизайна инфографики для маркетплейсов WB/Ozon и комплексного графического оформления сообществ ВКонтакте."
+    }
+    </script>
+
+    <link rel="icon" type="image/png" href="logo_header_final.png">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/imask"></script>
+
+    <style>
+        /* ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ДЛЯ СВЕТЛОЙ ТЕМЫ */
+        :root {
+            --bg-deep: #F4F4F9; 
+            --glass-bg: rgba(255, 255, 255, 0.45); 
+            --glass-border: 1px solid rgba(0, 0, 0, 0.06); 
+            --accent-blue: #0066FF; 
+            --text-main: #0A0A10; 
+            --text-dim: rgba(10, 10, 16, 0.65);
+            --elem-bg: rgba(0, 0, 0, 0.03);
+            --elem-border: rgba(0, 0, 0, 0.08);
+            --nav-bg: rgba(244, 244, 249, 0.85);
+            --font-main: 'Manrope', sans-serif;
+            --font-serif: 'Cormorant Garamond', serif;
+            --transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        /* ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ ДЛЯ ТЕМНОЙ ТЕМЫ (ТЕНЬ) */
+        [data-theme="dark"] {
+            --bg-deep: #05050A; 
+            --glass-bg: rgba(255, 255, 255, 0.02); 
+            --glass-border: 1px solid rgba(255, 255, 255, 0.07); 
+            --accent-blue: #38BDF8; 
+            --text-main: #F4F4F9;
+            --text-dim: rgba(244, 244, 249, 0.6);
+            --elem-bg: rgba(255, 255, 255, 0.04);
+            --elem-border: rgba(255, 255, 255, 0.12);
+            --nav-bg: rgba(5, 5, 10, 0.85);
+        }
+
+        /* СБРОС СТИЛЕЙ */
+        * { 
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0; 
+            outline: none; 
+            -webkit-tap-highlight-color: transparent; 
+        }
+        
+        html { 
+            scroll-behavior: smooth; 
+        }
+        
+        html, body {
+            overflow-x: hidden !important;
+            width: 100%;
+            position: relative;
+        }
+
+        body { 
+            background: var(--bg-deep); 
+            color: var(--text-main);
+            font-family: var(--font-main); 
+            line-height: 1.6;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+            transition: background-color 0.5s ease, color 0.5s ease;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        h1, h2, h3, .serif { 
+            font-family: var(--font-serif); 
+            font-weight: 500; 
+            letter-spacing: 1px; 
+        }
+        
+        a { 
+            text-decoration: none; 
+            color: inherit; 
+            transition: var(--transition); 
+        }
+
+        /* --- КОМПОНЕНТЫ ИНТЕРФЕЙСА (ГЛАСМОРФИЗМ) --- */
+        .glass {
+            background: var(--glass-bg);
+            backdrop-filter: blur(25px) saturate(140%);
+            -webkit-backdrop-filter: blur(25px) saturate(140%);
+            border: var(--glass-border);
+            transition: background-color 0.5s ease, border-color 0.5s ease;
+        }
+
+        .btn-lens {
+            background: var(--elem-bg);
+            backdrop-filter: blur(15px) saturate(160%);
+            -webkit-backdrop-filter: blur(15px) saturate(160%);
+            border: 1px solid var(--elem-border);
+            border-radius: 12px;
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .btn-lens:hover {
+            transform: scale(1.03) translateY(-1px);
+            border-color: var(--accent-blue);
+        }
+
+        /* --- ШАПКА САЙТА (HEADER) --- */
+        header {
+            position: fixed; 
+            top: 0; 
+            width: 100%; 
+            padding: 20px 5%;
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center;
+            z-index: 2000; 
+            transition: all 0.5s ease; 
+            background: transparent; 
+        }
+
+        header.scrolled { 
+            background: var(--nav-bg) !important; 
+            backdrop-filter: blur(20px) saturate(140%) !important; 
+            -webkit-backdrop-filter: blur(20px) saturate(140%) !important; 
+            padding: 12px 5% !important; 
+            border-bottom: var(--glass-border);
+        }
+
+        .header-left, .header-right {
+            display: flex; 
+            align-items: center; 
+            width: 33%;
+        }
+        .header-right {
+            justify-content: flex-end; 
+            gap: 15px;
+        }
+        .header-center {
+            width: 34%; 
+            display: flex; 
+            justify-content: center;
+        }
+
+        .brand-logo {
+            font-family: var(--font-serif);
+            font-size: 24px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--text-main);
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        #themeToggle {
+            padding: 0 15px; 
+            height: 38px; 
+            font-size: 10px; 
+            font-weight: 600; 
+            letter-spacing: 2px;
+            color: var(--text-main); 
+            text-transform: uppercase;
+        }
+
+        /* БУРГЕР-МЕНЮ СЛЕВА (ИЗ 4 СТРОГИХ ЛИНИЙ) */
+        .nav-trigger { 
+            position: relative; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            z-index: 2200; 
+            width: 44px; 
+            height: 44px; 
+        }
+        .nav-trigger span { 
+            position: absolute; 
+            left: 10px; 
+            height: 1.5px; 
+            background: var(--text-main); 
+            transition: var(--transition); 
+            width: 24px; 
+            border-radius: 1px;
+        }
+        .nav-trigger span:nth-child(1) { top: 13px; }
+        .nav-trigger span:nth-child(2) { top: 19px; }
+        .nav-trigger span:nth-child(3) { top: 25px; }
+        .nav-trigger span:nth-child(4) { top: 31px; }
+
+        .nav-trigger.active span:nth-child(1) { top: 21px; transform: rotate(45deg); width: 26px; }
+        .nav-trigger.active span:nth-child(2) { opacity: 0; transform: translateX(-10px); }
+        .nav-trigger.active span:nth-child(3) { opacity: 0; transform: translateX(10px); }
+        .nav-trigger.active span:nth-child(4) { top: 21px; transform: rotate(-45deg); width: 26px; }
+
+        /* БОКОВАЯ ШТОРКА НАВИГАЦИИ */
+        .glass-sidebar {
+            position: fixed; 
+            top: 0; 
+            left: -100%; 
+            width: 320px; 
+            height: 100vh;
+            background: var(--nav-bg); 
+            backdrop-filter: blur(30px) saturate(150%); 
+            -webkit-backdrop-filter: blur(30px) saturate(150%); 
+            border-right: var(--glass-border);
+            z-index: 2100; 
+            display: flex; 
+            flex-direction: column;
+            padding: 100px 40px 40px;      
+            transition: left 0.6s cubic-bezier(0.785, 0.135, 0.15, 0.86); 
+        }
+        .glass-sidebar.active { 
+            left: 0; 
+        }
+
+        .sidebar-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.2);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 2050;
+            transition: var(--transition);
+            backdrop-filter: blur(4px);
+        }
+        .sidebar-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .nav-links a {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 500;
+            color: var(--text-main);
+            opacity: 0.7;
+        }
+        .nav-links a:hover {
+            opacity: 1;
+            color: var(--accent-blue);
+            transform: translateX(5px);
+        }
+        
+        /* КОНТЕЙНЕР ДЛЯ СЕТКИ BENTO */
+        .main-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 120px 5% 60px;
+            min-height: 120vh;
+        }
+
+        @media (max-width: 768px) {
+            .glass-sidebar { width: 100%; left: -100%; text-align: center; justify-content: center; }
+            .nav-links { gap: 35px; }
+            .nav-links a { font-size: 18px; }
+            .header-left, .header-right { width: 40%; }
+            .header-center { width: 20%; }
+            .brand-logo { font-size: 18px; letter-spacing: 2px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Затемнение заднего плана при выезде шторки -->
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="toggleNav()"></div>
+
+<!-- Боковая шторка навигации (Гласморфизм) -->
+<nav class="glass-sidebar" id="navOverlay">
+    <div class="nav-links">
+        <a href="#about" onclick="toggleNav()">Обо мне</a>
+        <a href="#portfolio" onclick="toggleNav()">Портфолио</a>
+        <a href="#prices" onclick="toggleNav()">Услуги и Прайс</a>
+        <a href="#process" onclick="toggleNav()">Этапы работы</a>
+        <a href="journal.html">Журнал / Блог</a>
+        <a href="https://vk.com/im?sel=-233807236&entrypoint=community_page" target="_blank" style="color: var(--accent-blue); font-weight: 600;">Обсудить проект →</a>
+    </div>
+</nav>
+
+<!-- Шапка сайта -->
+<header id="header">
+    <div class="header-left">
+        <div class="nav-trigger btn-lens" id="navTrigger" onclick="toggleNav()">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <div class="header-center">
+        <div class="brand-logo">Arina.Design</div>
+    </div>
+
+    <div class="header-right">
+        <button id="themeToggle" class="btn-lens" onclick="toggleTheme()" aria-label="Переключить тему">СВЕТ</button>
+    </div>
+</header>
+
+<!-- Основной каркас под Bento Grid -->
+<main class="main-container">
+    
+    <!-- ТУТ БУДУТ ВАШИ КАРТОЧКИ БЕНТО СЕТКИ -->
+    <div style="text-align: center; padding: 100px 0; opacity: 0.5;">
+        <h2 class="serif" style="font-size: 32px; margin-bottom: 15px;">Архитектура Bento-Glass Сетки</h2>
+        <p style="font-size: 14px;">Консоль активна. Каркас готов к развертыванию функциональных блоков.</p>
+    </div>
+
+</main>
+
+<script>
+    // --- ПЕРЕКЛЮЧЕНИЕ ТЕМЫ (СВЕТ / ТЕНЬ) ---
+    function toggleTheme() {
+        const html = document.documentElement;
+        const currentTheme = html.getAttribute('data-theme');
+        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+        
+        html.setAttribute('data-theme', newTheme);
+        localStorage.setItem('theme', newTheme);
+        
+        const btn = document.getElementById('themeToggle');
+        btn.innerText = newTheme === 'dark' ? 'СВЕТ' : 'ТЕНЬ';
+    }
+
+    // Синхронизация текста на кнопке при первичной загрузке
+    window.addEventListener('DOMContentLoaded', () => {
+        const theme = document.documentElement.getAttribute('data-theme');
+        document.getElementById('themeToggle').innerText = theme === 'dark' ? 'СВЕТ' : 'ТЕНЬ';
+    });
+
+    // Изменение прозрачности и высоты шапки при скролле
+    window.addEventListener('scroll', () => {
+        const header = document.getElementById('header');
+        if (window.scrollY > 30) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
+
+    // Управление шторкой навигации
+    function toggleNav() {
+        const overlay = document.getElementById('navOverlay');
+        const trigger = document.getElementById('navTrigger');
+        const sideOverlay = document.getElementById('sidebarOverlay');
+        
+        trigger.classList.toggle('active');
+        overlay.classList.toggle('active');
+        sideOverlay.classList.toggle('active');
+        
+        // Блокируем скролл основного контента при открытом меню
+        document.body.style.overflow = overlay.classList.contains('active') ? 'hidden' : 'auto';
+    }
+</script>
+
+</body>
+</html>
